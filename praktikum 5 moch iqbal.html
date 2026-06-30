@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Nilai Mahasiswa</title>
+</head>
+<body>
+
+    <h2>Form Input Nilai Mahasiswa</h2>
+
+    <form id="formNilai">
+        <label>Nama Mahasiswa:</label><br>
+        <input type="text" id="nama"><br><br>
+
+        <label>Nilai UTS:</label><br>
+        <input type="text" id="uts"><br><br>
+
+        <label>Nilai UAS:</label><br>
+        <input type="text" id="uas"><br><br>
+
+        <label>Indeks Nilai:</label><br>
+        <input type="text" id="indeks" readonly><br><br>
+
+        <button type="button" onclick="hitungNilai()">Hitung</button>
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
